@@ -1,0 +1,39 @@
+[
+  {
+    "invoice_id": "INV-005",
+    "Description": "Ноутбук",
+    "Q-ty": 1,
+    "Price": 75000.00,
+    "Amount": 75000.00
+  },
+  {
+    "invoice_id": "INV-005",
+    "Description": "Мышь беспроводная",
+    "Q-ty": 1,
+    "Price": 1500.00,
+    "Amount": 1500.00
+  },
+  {
+    "invoice_id": "INV-005",
+    "Description": "Клавиатура механическая",
+    "Q-ty": 1,
+    "Price": 3500.00,
+    "Amount": 3500.00
+  },
+  {
+    "invoice_id": "INV-006",
+    "Description": "Книга по Python",
+    "Q-ty": 2,
+    "Price": 1200.00,
+    "Amount": 2400.00
+  },
+  {
+    "invoice_id": "INV-006",
+    "Description": "Блокнот",
+    "Q-ty": 3,
+    "Price": 150.00,
+    "Amount": 450.00
+  }
+]
+
+
